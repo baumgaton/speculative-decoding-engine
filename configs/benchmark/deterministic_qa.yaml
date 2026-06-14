@@ -1,0 +1,3 @@
+name: deterministic_qa
+prompt_type: deterministic_qa
+prompt_file: data/prompts/deterministic_qa.txt

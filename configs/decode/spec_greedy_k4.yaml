@@ -1,0 +1,9 @@
+name: spec_greedy_k4
+decode:
+  mode: greedy
+  draft_length: 4
+  stop_on_eos: true
+  temperature: 0.0
+  top_p: null
+  top_k: null
+

@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+.env
+.venv/
+venv/
+
+build/
+dist/
+*.egg-info/
+
+*.log
+.DS_Store
+
+# outputs/*
+# !outputs/.gitkeep
+# !outputs/logs/
+# !outputs/logs/.gitkeep
+# !outputs/metrics/
+# !outputs/metrics/.gitkeep
+# !outputs/profiler/
+# !outputs/profiler/.gitkeep
+# !outputs/reports/
+# !outputs/reports/.gitkeep

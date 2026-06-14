@@ -1,0 +1,3 @@
+name: open_qa
+prompt_type: open_qa
+prompt_file: data/prompts/open_qa.txt

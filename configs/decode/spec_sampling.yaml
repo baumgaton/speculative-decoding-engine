@@ -1,0 +1,8 @@
+name: spec_sampling
+decode:
+  mode: sampling
+  draft_length: 4
+  stop_on_eos: true
+  temperature: 0.7
+  top_p: 0.9
+  top_k: null

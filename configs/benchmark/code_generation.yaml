@@ -1,0 +1,3 @@
+name: code_generation
+prompt_type: code
+prompt_file: data/prompts/code_generation.txt

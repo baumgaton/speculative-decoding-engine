@@ -1,0 +1,8 @@
+name: torch_profiler
+
+profiler:
+  record_shapes: false
+  profile_memory: true
+  with_stack: false
+  export_chrome_trace: true
+  top_ops: 20

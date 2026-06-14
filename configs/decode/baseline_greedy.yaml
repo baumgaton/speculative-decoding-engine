@@ -1,0 +1,7 @@
+name: baseline_greedy
+decode:
+  mode: greedy
+  max_new_tokens: 128
+  stop_on_eos: true
+  temperature: 0.0
+

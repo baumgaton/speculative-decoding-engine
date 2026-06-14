@@ -1,0 +1,26 @@
+name: small_debug_pair
+description: Local small Qwen pair for stage-1 tokenizer and model metadata checks.
+
+runtime:
+  dtype: bf16
+  device: cuda
+  low_cpu_mem_usage: true
+
+tokenizer:
+  trust_remote_code: true
+  local_files_only: true
+  use_fast: true
+  use_chat_template: true
+  add_generation_prompt: true
+  add_special_tokens: false
+
+models:
+  draft:
+    role: draft
+    name: Qwen2.5-0.5B
+    path: ${HOME}/model_cache/Qwen2.5-0.5B
+  target:
+    role: target
+    name: Qwen2.5-1.5B
+    path: ${HOME}/model_cache/Qwen2.5-1.5B
+

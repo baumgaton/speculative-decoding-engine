@@ -1,0 +1,13 @@
+# The CUDA/PyTorch stack is provided by the prebuilt `vllm` conda env.
+# Treat this file as a project dependency reference, not as a blind env reset.
+torch>=2.10
+transformers>=4.57
+accelerate>=1.13
+safetensors>=0.7
+sentencepiece>=0.2
+pyyaml>=6.0
+tqdm>=4.67
+
+# Test dependency.
+pytest>=9.0
+

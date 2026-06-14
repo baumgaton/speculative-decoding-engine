@@ -1,0 +1,17 @@
+model:
+  role: target
+  name: Qwen3-14B
+  path: ${HOME}/model_cache/Qwen3-14B
+  dtype: bf16
+  device: cuda
+  trust_remote_code: true
+  local_files_only: true
+  use_fast: true
+  low_cpu_mem_usage: true
+
+tokenizer:
+  use_chat_template: true
+  add_generation_prompt: true
+  add_special_tokens: false
+  enable_thinking: false
+

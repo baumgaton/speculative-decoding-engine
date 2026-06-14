@@ -1,0 +1,23 @@
+name: draft_length_sweep
+
+benchmark:
+  max_new_tokens: 32
+  warmup: 1
+  repeat: 3
+  use_cuda_events: true
+
+sweep:
+  draft_lengths: [2, 4, 8]
+  # Default matrix uses greedy decoding. Pass --spec-mode sampling with non-zero temperatures.
+  temperatures: [0.0]
+
+prompt_sets:
+  - name: code_generation
+    type: code
+    path: data/prompts/code_generation.txt
+  - name: deterministic_qa
+    type: deterministic_qa
+    path: data/prompts/deterministic_qa.txt
+  - name: open_qa
+    type: open_qa
+    path: data/prompts/open_qa.txt
